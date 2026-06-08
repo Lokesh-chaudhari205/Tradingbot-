@@ -1,0 +1,2 @@
+# Tradingbot-
+General Trading Bot 
