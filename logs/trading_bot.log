@@ -1,0 +1,79 @@
+2026-06-08 13:32:31,882 WARNING bot.client: API key/secret not provided — signed endpoints will fail until set
+2026-06-08 13:32:31,884 INFO bot.orders: Placing order BUY MARKET BTCUSDT qty=0.001 price=None
+2026-06-08 13:32:31,885 ERROR run_cli: Order failed
+Traceback (most recent call last):
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\run_cli.py", line 44, in main
+    res = place_order(client, symbol=args.symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\orders.py", line 10, in place_order
+    resp = client.place_order(symbol=symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 63, in place_order
+    raise RuntimeError("API secret not configured for signing requests")
+RuntimeError: API secret not configured for signing requests
+2026-06-08 13:32:48,131 WARNING bot.client: API key/secret not provided — signed endpoints will fail until set
+2026-06-08 13:32:48,131 INFO bot.orders: Placing order SELL LIMIT BTCUSDT qty=0.001 price=60000.0
+2026-06-08 13:32:48,132 ERROR run_cli: Order failed
+Traceback (most recent call last):
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\run_cli.py", line 44, in main
+    res = place_order(client, symbol=args.symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\orders.py", line 10, in place_order
+    resp = client.place_order(symbol=symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 63, in place_order
+    raise RuntimeError("API secret not configured for signing requests")
+RuntimeError: API secret not configured for signing requests
+2026-06-08 13:35:18,070 INFO bot.orders: Placing order SELL LIMIT BTCUSDT qty=0.001 price=60000.0
+2026-06-08 13:35:18,070 INFO bot.client: POST https://testnet.binancefuture.com/fapi/v1/order {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'timestamp': 1780905918070, 'price': 60000.0, 'timeInForce': 'GTC', 'signature': '29544db9b22db7b62e44d3f43c09d119c947b3e9cc943fb5236088ff93da49c3'}
+2026-06-08 13:35:18,959 INFO bot.client: Response 401 {"code":-2014,"msg":"API-key format invalid."}
+2026-06-08 13:35:18,960 ERROR bot.client: Network/API error during POST https://testnet.binancefuture.com/fapi/v1/order
+Traceback (most recent call last):
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 37, in _post
+    resp.raise_for_status()
+  File "C:\Users\my\AppData\Roaming\Python\Python310\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.001&timestamp=1780905918070&price=60000.0&timeInForce=GTC&signature=29544db9b22db7b62e44d3f43c09d119c947b3e9cc943fb5236088ff93da49c3
+2026-06-08 13:35:18,981 ERROR run_cli: Order failed
+Traceback (most recent call last):
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\run_cli.py", line 46, in main
+    res = place_order(client, symbol=args.symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\orders.py", line 10, in place_order
+    resp = client.place_order(symbol=symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 66, in place_order
+    return self._post(path, params)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 37, in _post
+    resp.raise_for_status()
+  File "C:\Users\my\AppData\Roaming\Python\Python310\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.001&timestamp=1780905918070&price=60000.0&timeInForce=GTC&signature=29544db9b22db7b62e44d3f43c09d119c947b3e9cc943fb5236088ff93da49c3
+2026-06-08 13:35:26,009 WARNING bot.client: API key/secret not provided — signed endpoints will fail until set
+2026-06-08 13:35:26,009 INFO bot.orders: Placing order BUY MARKET BTCUSDT qty=0.001 price=None
+2026-06-08 13:35:26,009 ERROR run_cli: Order failed
+Traceback (most recent call last):
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\run_cli.py", line 46, in main
+    res = place_order(client, symbol=args.symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\orders.py", line 10, in place_order
+    resp = client.place_order(symbol=symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 63, in place_order
+    raise RuntimeError("API secret not configured for signing requests")
+RuntimeError: API secret not configured for signing requests
+2026-06-08 13:39:47,283 INFO bot.orders: Placing order SELL LIMIT BTCUSDT qty=0.001 price=60000.0
+2026-06-08 13:39:47,283 INFO bot.client: POST https://testnet.binancefuture.com/fapi/v1/order {'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'timestamp': 1780906187283, 'price': 60000.0, 'timeInForce': 'GTC', 'signature': '1b9604980b21703ac00f409c69dddbdcb03b8bd73e17a9b27307423319d865d5'}
+2026-06-08 13:39:47,690 INFO bot.client: Response 401 {"code":-2014,"msg":"API-key format invalid."}
+2026-06-08 13:39:47,691 ERROR bot.client: Network/API error during POST https://testnet.binancefuture.com/fapi/v1/order
+Traceback (most recent call last):
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 37, in _post
+    resp.raise_for_status()
+  File "C:\Users\my\AppData\Roaming\Python\Python310\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.001&timestamp=1780906187283&price=60000.0&timeInForce=GTC&signature=1b9604980b21703ac00f409c69dddbdcb03b8bd73e17a9b27307423319d865d5
+2026-06-08 13:39:47,693 ERROR run_cli: Order failed
+Traceback (most recent call last):
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\run_cli.py", line 46, in main
+    res = place_order(client, symbol=args.symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\orders.py", line 10, in place_order
+    resp = client.place_order(symbol=symbol, side=side, order_type=order_type, quantity=quantity, price=price)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 66, in place_order
+    return self._post(path, params)
+  File "C:\Users\my\OneDrive\Desktop\Tradingbot\bot\client.py", line 37, in _post
+    resp.raise_for_status()
+  File "C:\Users\my\AppData\Roaming\Python\Python310\site-packages\requests\models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 401 Client Error: Unauthorized for url: https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.001&timestamp=1780906187283&price=60000.0&timeInForce=GTC&signature=1b9604980b21703ac00f409c69dddbdcb03b8bd73e17a9b27307423319d865d5

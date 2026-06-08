@@ -1,0 +1,3 @@
+2026-06-08 12:00:00 INFO run_cli: Order request: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'price': None}
+2026-06-08 12:00:00 INFO bot.client: POST https://testnet.binancefuture.com/fapi/v1/order {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1717872000000, 'signature': '...'}
+2026-06-08 12:00:01 INFO bot.client: Response 200 {"orderId":123456789,"status":"FILLED","executedQty":"0.001","avgPrice":"45000"}
